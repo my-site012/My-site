@@ -36,7 +36,7 @@ const KV_URL = (
   process.env.mysite_KV_REST_API_URL ||
   process.env.MYSITE_KV_REST_API_URL ||
   _redisUrlParsed?.url ||
-  "https://logical-gnu-171787.upstash.io"
+  "https://pleasant-kingfish-236932.upstash.io"
 ).trim();
 
 const KV_TOKEN = (
@@ -45,7 +45,7 @@ const KV_TOKEN = (
   process.env.mysite_KV_REST_API_TOKEN ||
   process.env.MYSITE_KV_REST_API_TOKEN ||
   _redisUrlParsed?.token ||
-  "gQAAAAAAAp8LAAIgcDJiZDg5ZDlmNDA0MTY0MjhkYTJmY2Y1ZmY5ZDMyYTk5MA"
+  "gQAAAAAAA52EAAIgcDJjODdmYTQ2ZTExNDg0OWY2YWY3N2E2Mzc0NWViYTYxZA"
 ).trim();
 
 export function isKvAvailable(): boolean {
