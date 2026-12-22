@@ -60,3 +60,5 @@ my-site/
 .env*.local
 *.zip
 original_*.webp
+
+.env*
