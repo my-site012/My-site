@@ -1,5 +1,6 @@
 import { locations, getAllStates, getStateSlug, getCitySlug } from "@/lib/data/locations";
 import AdCard from "@/components/AdCard";
+import PopularSearches from "@/components/PopularSearches";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getDeterministicImagesPool, getNameFromId, getPriceFromId, getContactNumber, getHash } from "@/lib/ad-logic";
@@ -45,7 +46,7 @@ function parseSpintax(text: string, seed: number): string {
 }
 
 function getMassageStateSeoData(stateName: string) {
-  const hash = getCityHash(stateName);
+  const hash = getCityHash(stateName) + 29;
 
   const massageMetaTitles = [
     `Massage Service in ${stateName} | Full Body Spa & Female to Male Massage`,
@@ -512,6 +513,12 @@ export default async function MassageStatePage({ params }: { params: Promise<{ s
                 );
               })}
             </div>
+            <PopularSearches
+              locationName={stateName}
+              slug={state}
+              category="massage"
+              isState={true}
+            />
           </section>
         </main>
       </div>

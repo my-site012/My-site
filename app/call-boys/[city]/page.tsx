@@ -1,6 +1,7 @@
 import { getAllCities, getCitySlug, getStateFromCity, locations, EXTENDED_CITIES } from "@/lib/data/locations";
 import AdCard from "@/components/AdCard";
 import NearbyCitiesNav from "@/components/NearbyCitiesNav";
+import PopularSearches from "@/components/PopularSearches";
 import { generateEnhancedLocalBusinessSchema, generateBreadcrumbsSchema } from "@/lib/seo-enhancements";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -309,12 +310,12 @@ export default async function CallBoyCityPage({ params, searchParams }: { params
 
       {/* SEO Content */}
       <article className="max-w-4xl mx-auto px-4 py-12 prose prose-lg prose-red text-gray-800 border-t">
-        <h2 className="text-2xl mb-4">Find a Genuine Call Boy in {cityName}</h2>
+        <h2 className="text-2xl mb-4">Verified Male Companions &amp; Call Boys in {cityName}</h2>
         <p className="mb-6 leading-relaxed">
-          Welcome to India's most trusted male companion directory. Whether you are a <strong>woman seeking a charming partner</strong>, or an individual looking for a fun and memorable experience, our verified <strong>call boy profiles in {cityName}</strong> are here for you. Every profile is real, handsome, and thoroughly screened.
+          Explore India&apos;s updated directory for <strong>independent call boys in {cityName}</strong>. Whether you are seeking a friendly dinner partner, a travel companion, or a discreet evening date, our verified male profiles in {cityName} offer genuine photos and direct phone contact without agency interference.
         </p>
         <p className="mb-8 leading-relaxed">
-          Our <strong>call boys in {cityName}</strong> are well-groomed, educated, and trained in providing a comfortable, respectful, and enjoyable companionship experience. Whether you need a date for a social event, a travel partner, or simply someone to spend quality time with, we have the perfect companion for you.
+          All <strong>call boys in {cityName}</strong> are well-presented, respectful, and available for both private incalls and hotel outcalls across {state}. You can connect directly, confirm timing and rates upfront, and pay in cash only after meeting in person.
         </p>
 
         {/* What We Offer */}
@@ -446,6 +447,12 @@ export default async function CallBoyCityPage({ params, searchParams }: { params
           stateName={state}
           categorySlug="call-boys"
           categoryLabel="Call Boys"
+        />
+
+        <PopularSearches
+          locationName={cityName}
+          slug={city}
+          category="call-boys"
         />
 
 

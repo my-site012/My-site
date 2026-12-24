@@ -1,5 +1,6 @@
 import { locations, getAllStates, getStateSlug, getCitySlug, getCallGirlsSlug } from "@/lib/data/locations";
 import AdCard from "@/components/AdCard";
+import PopularSearches from "@/components/PopularSearches";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getCitySeo, getDefaultSeoData } from "@/lib/seo-templates";
@@ -270,6 +271,13 @@ export default async function StatePage({ params }: { params: Promise<{ state: s
                 </div>
               ))}
             </div>
+
+            <PopularSearches
+              locationName={stateName}
+              slug={state}
+              category="call-girls"
+              isState={true}
+            />
           </article>
         </main>
       </div>

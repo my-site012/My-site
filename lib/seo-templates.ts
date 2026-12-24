@@ -102,10 +102,10 @@ export function parseSpintax(text: string, seed: number): string {
 }
 
 export function getDefaultSeoData(cityName: string, state: string): CitySEOContent {
-  const hash = getCityHash(cityName);
+  const hash = getCityHash(cityName) + 31;
   
   const titleIndex = hash % metaTitles.length;
-  const descIndex = (hash + 5) % metaDescriptions.length;
+  const descIndex = (hash + 11) % metaDescriptions.length;
 
   const metaTitleTemplate = metaTitles[titleIndex].replace(/\(City\)/g, cityName);
   const metaDescriptionTemplate = metaDescriptions[descIndex].replace(/\(City\)/g, cityName);
@@ -114,25 +114,25 @@ export function getDefaultSeoData(cityName: string, state: string): CitySEOConte
 
   const h1Options = [
     `Call Girls in ${cityName} | Verified Independent Companions`,
-    `Verified Independent Call Girls in ${cityName} | Direct Contact`,
-    `${cityName} Call Girls | Direct Contact & Real Photos`,
-    `Top Independent Call Girl Service in ${cityName} | Verified Profiles`,
-    `Verified Escort Service in ${cityName} | Direct Companion Booking`
+    `Independent Call Girls in ${cityName} | Direct Contact Numbers`,
+    `${cityName} Call Girls | Real Photos & Direct Booking`,
+    `Trusted Call Girl Service in ${cityName} | Verified Profiles`,
+    `Verified Escort Directory in ${cityName} | 24/7 Companions`
   ];
   const h1Template = h1Options[hash % h1Options.length];
 
-  const heroSubtextTemplate = `{Discover|Explore|Find|Browse|Search for} {verified|genuine|premium|top-rated|trusted} independent <strong class="font-bold">Call Girls in ${cityName}</strong> {with direct|offering instant|providing verified} phone numbers. {Our directory features|We present|Find authentic|Browse our extensive catalog of} local college call girls, mature housewife escorts, and VIP models available for incall and outcall meetings across ${state}. {All bookings operate on a strict|We strictly enforce a|Every meeting follows a|Enjoy complete financial peace of mind with our} <strong class="font-bold">zero advance payment</strong> policy.`;
+  const heroSubtextTemplate = `{Browse|Explore|Discover|Find|Connect with} {verified|authentic|trusted|top-rated|genuine} independent <strong class="font-bold">Call Girls in ${cityName}</strong> {with direct|offering instant|providing active} phone numbers. {Our updated directory features|Explore genuine listings of|Choose from active profiles of} college companions, mature housewives, and VIP models available for incall and outcall meetings across ${state}. {Every booking follows a strict|We strictly maintain a|Enjoy complete peace of mind with our} <strong class="font-bold">zero advance payment</strong> policy.`;
 
   const introHeadingOptions = [
-    `Verified Call Girl Services in ${cityName}`,
-    `Independent Call Girls & Escorts in ${cityName}`,
-    `Genuine Call Girl Directory in ${cityName}`,
-    `Safe & Confidential Escort Service in ${cityName}`
+    `Verified Independent Call Girls in ${cityName}`,
+    `Trusted Escort & Companion Directory in ${cityName}`,
+    `Authentic Call Girl Profiles in ${cityName}`,
+    `Private & Discreet Companion Service in ${cityName}`
   ];
   const introHeadingTemplate = introHeadingOptions[hash % introHeadingOptions.length];
 
-  const introTemplate = `<p class="mb-4">{Welcome to the premier directory for|Explore the most trusted platform for|Discover authentic listings of|Browse top-rated profiles for|Connect directly with verified} <strong class="font-bold">Call Girls in ${cityName}</strong>, {where sophistication meets genuine companionship|delivering discreet and high-class companion experiences|offering verified escort services with utmost privacy|ensuring authentic dating and companion arrangements}. {Whether you are traveling to ${cityName} for business meetings|If you are visiting ${cityName} for corporate trips|When traveling across ${cityName} for leisure or work|As a local resident seeking a peaceful date|If you seek an elite companion for dinner or evening events}, {our portal connects you directly with|we provide direct access to|our directory links you with|you can instantly connect with} verified <strong class="font-bold">${cityName} Call Girls</strong>. {All listings provide direct contact details|Every profile is self-managed by independent providers|Our platform ensures zero-middleman communication} featuring genuine photos and transparent details.</p>
-<p class="mb-4">{We maintain a strict zero-advance payment policy.|Our platform operates on complete payment transparency.|We support direct face-to-face payments.|Payment security is maintained through direct settlement.} {Clients are advised never to transfer|Please refrain from transferring|Never pay any online} booking charges, registration fees, or advance deposits online. All service charges are settled strictly face-to-face in person {after meeting your companion at your chosen venue|upon arrival at your hotel room or residence|in person after physical identity verification} in ${cityName}. {From upscale hotel suites along central avenues to private residential outcalls|Whether at 5-star hotel lounges or private apartments|Across all prime districts and residential areas in ${cityName}}, {our providers offer discretion, warmth, and tailored experiences|companions deliver utmost privacy and memorable experiences|independent escorts maintain complete confidentiality and personal warmth} suited to your schedule.</p>`;
+  const introTemplate = `<p class="mb-4">{Welcome to the updated directory for|Explore our trusted platform for|Discover genuine listings of|Connect directly with verified} <strong class="font-bold">Call Girls in ${cityName}</strong>, {designed for gentlemen seeking discreet and reliable companionship|offering private and memorable companion experiences|delivering authentic dating arrangements with complete privacy}. {Whether you are visiting ${cityName} for business travel|If you are staying in ${cityName} for work or leisure|As a local resident looking for quality company}, {our portal connects you directly with|you can instantly reach|our directory gives you direct access to} verified <strong class="font-bold">${cityName} Call Girls</strong>. {All profiles are self-managed by independent advertisers|Every listing features direct contact details|Communication stays direct without middlemen} with clear rates and real photos.</p>
+<p class="mb-4">{We follow a strict pay-after-meeting policy.|Payment transparency and client safety come first.|All bookings operate on direct in-person settlement.} {Never transfer any|Clients should avoid sending|Do not pay any} booking fee, registration charge, or security deposit online. Service charges are settled strictly face-to-face {after meeting your companion at your hotel or residence|upon arrival and verification at your chosen venue} in ${cityName}. {From business hotels in central hubs to private residential outcalls|Across all major neighborhoods and hotel zones in ${cityName}}, {independent companions provide warmth, discretion, and tailored company|providers ensure privacy and an unforgettable evening} around your schedule.</p>`;
 
   const whyChooseHeadingTemplate = `Why Choose CallGirl4U for Call Girls in ${cityName}`;
 

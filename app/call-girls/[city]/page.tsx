@@ -2,6 +2,7 @@ import { getAllCities, getCitySlug, getStateFromCity, locations, getCallGirlsSlu
 import { cityContentData, CitySEOContent } from "@/lib/data/cityContent";
 import AdCard from "@/components/AdCard";
 import NearbyCitiesNav from "@/components/NearbyCitiesNav";
+import PopularSearches from "@/components/PopularSearches";
 import { generateEnhancedLocalBusinessSchema, generateBreadcrumbsSchema } from "@/lib/seo-enhancements";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -527,6 +528,12 @@ export default async function CityPage({ params, searchParams }: { params: Promi
           categorySlug="call-girls"
           categoryLabel="Escorts"
           subAreas={citySubAreas}
+        />
+
+        <PopularSearches
+          locationName={cityName}
+          slug={city}
+          category="call-girls"
         />
 
 

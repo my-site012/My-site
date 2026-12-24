@@ -1,5 +1,6 @@
 import { locations, getAllStates, getStateSlug, getCitySlug } from "@/lib/data/locations";
 import AdCard from "@/components/AdCard";
+import PopularSearches from "@/components/PopularSearches";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getDeterministicBoyImagesPool, getPriceFromId, getBoyNameFromId } from "@/lib/ad-logic";
@@ -163,12 +164,12 @@ export default async function CallBoyStatePage({ params }: { params: Promise<{ s
 
           {/* SEO Article */}
           <article className="mt-16 prose prose-lg prose-red max-w-none text-gray-800 border-t pt-8">
-            <h2 className="text-2xl mb-4">Find Your Perfect Male Companion in {stateName}</h2>
+            <h2 className="text-2xl mb-4">Verified Male Companions &amp; Call Boys in {stateName}</h2>
             <p className="mb-6 leading-relaxed">
-              Welcome to India's most trusted male companion directory. Whether you are a <strong>woman looking for a charming partner</strong>, or an individual seeking a fun and memorable experience, our verified <strong>call boy profiles across {stateName}</strong> are here for you. Every profile is real, handsome, and thoroughly screened before being listed.
+              Explore our updated state directory for <strong>independent call boys across {stateName}</strong>. Whether you want a well-groomed date for a dinner evening, a travel companion, or private company, our verified male profiles across {stateName} feature real photos and direct contact.
             </p>
             <p className="mb-8 leading-relaxed">
-              Our <strong>call boys in {stateName}</strong> are well-groomed, educated, and trained to provide a comfortable, respectful, and enjoyable companionship experience across Dinner dates, travel, social events, and more.
+              Listed <strong>call boys in {stateName}</strong> operate independently with transparent rates and a strict pay-after-meeting policy—no online advance or registration fee required.
             </p>
 
             {/* Services Box */}
@@ -292,6 +293,12 @@ export default async function CallBoyStatePage({ params }: { params: Promise<{ s
                 );
               })}
             </div>
+            <PopularSearches
+              locationName={stateName}
+              slug={state}
+              category="call-boys"
+              isState={true}
+            />
           </section>
         </main>
       </div>

@@ -1,6 +1,7 @@
 import { getAllCities, getCitySlug, getStateFromCity, locations, EXTENDED_CITIES, isExtendedCity } from "@/lib/data/locations";
 import AdCard from "@/components/AdCard";
 import NearbyCitiesNav from "@/components/NearbyCitiesNav";
+import PopularSearches from "@/components/PopularSearches";
 import { generateEnhancedLocalBusinessSchema, generateBreadcrumbsSchema } from "@/lib/seo-enhancements";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -55,7 +56,7 @@ function parseSpintax(text: string, seed: number): string {
 }
 
 function getMassageSeoData(cityName: string, state: string) {
-  const hash = getCityHash(cityName);
+  const hash = getCityHash(cityName) + 29;
 
   const massageMetaTitles = [
     `Massage Service in ${cityName} | Full Body Spa & Female to Male Massage`,
@@ -656,6 +657,12 @@ export default async function MassageCityPage({ params, searchParams }: { params
           stateName={state}
           categorySlug="massage"
           categoryLabel="Massage"
+        />
+
+        <PopularSearches
+          locationName={cityName}
+          slug={city}
+          category="massage"
         />
 
 
