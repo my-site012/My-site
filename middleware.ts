@@ -6,7 +6,7 @@ const BOTS_REGEX = /bot|googlebot|bingbot|crawler|spider|robot|crawling|ahrefs|s
 
 let cachedMaintenance = false;
 let lastChecked = 0;
-const CACHE_TTL = 300000; // 5 minutes cache to prevent latency on every request
+const CACHE_TTL = 900000; // 15 minutes cache to minimize KV & CPU usage
 const STATE_SLUGS_SET = new Set(getAllStates().map(getStateSlug));
 
 export async function middleware(request: NextRequest) {
@@ -215,8 +215,8 @@ export async function middleware(request: NextRequest) {
     const now = Date.now();
     if (now - lastChecked > CACHE_TTL) {
       try {
-        const KV_URL = process.env.KV_REST_API_URL || "https://logical-gnu-171787.upstash.io";
-        const KV_TOKEN = process.env.KV_REST_API_TOKEN || "gQAAAAAAAp8LAAIgcDJiZDg5ZDlmNDA0MTY0MjhkYTJmY2Y1ZmY5ZDMyYTk5MA";
+        const KV_URL = process.env.KV_REST_API_URL || "https://pleasant-kingfish-236932.upstash.io";
+        const KV_TOKEN = process.env.KV_REST_API_TOKEN || "gQAAAAAAA52EAAIgcDJjODdmYTQ2ZTExNDg0OWY2YWY3N2E2Mzc0NWViYTYxZA";
 
         const res = await fetch(`${KV_URL}/get/maintenance_mode`, {
           headers: { Authorization: `Bearer ${KV_TOKEN}` },

@@ -1,6 +1,7 @@
 import { getAllCities, getCitySlug, getStateFromCity, locations, getCallGirlsSlug, EXTENDED_CITIES, isExtendedCity } from "@/lib/data/locations";
 import { cityContentData, CitySEOContent } from "@/lib/data/cityContent";
 import AdCard from "@/components/AdCard";
+import PaginatedAdGrid from "@/components/PaginatedAdGrid";
 import NearbyCitiesNav from "@/components/NearbyCitiesNav";
 import PopularSearches from "@/components/PopularSearches";
 import { generateEnhancedLocalBusinessSchema, generateBreadcrumbsSchema } from "@/lib/seo-enhancements";
@@ -66,11 +67,8 @@ function getDisplayCityName(city: string): string {
   return city.replace(/-/g, " ").replace(/\b\w/g, c => c.toUpperCase());
 }
 
-export async function generateMetadata({ params, searchParams }: { params: Promise<{ city: string }>, searchParams: Promise<{ page?: string }> }): Promise<Metadata> {
+export async function generateMetadata({ params }: { params: Promise<{ city: string }> }): Promise<Metadata> {
   const { city } = await params;
-  const { page } = (await searchParams) || {};
-  const currentPage = parseInt(page || "1");
-  const isPage2 = currentPage > 1;
 
   if (!validSlugs.has(city.toLowerCase())) {
     notFound();
@@ -120,28 +118,21 @@ export async function generateMetadata({ params, searchParams }: { params: Promi
     keywords = extraKeywords + seoData.metaKeywords;
   }
 
-  if (isPage2) {
-    title = `${title} | Page ${currentPage}`;
-    description = `${description} (Page ${currentPage})`;
-  }
-
   return {
     title,
     description,
     keywords,
-    robots: isPage2 
-      ? { index: false, follow: true } 
-      : {
-          index: true,
-          follow: true,
-          googleBot: {
-            index: true,
-            follow: true,
-            "max-image-preview": "large",
-            "max-snippet": -1,
-            "max-video-preview": -1,
-          },
-        },
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+        "max-video-preview": -1,
+      },
+    },
     alternates: {
       canonical: `https://callgirl4u.com/call-girls/${canonicalSlug}`,
     }
@@ -161,13 +152,11 @@ function getMergedSeoData(cityName: string, state: string, citySlug: string): Ci
   };
 }
 
-export default async function CityPage({ params, searchParams }: { params: Promise<{ city: string }>, searchParams: Promise<{ page?: string }> }) {
+export default async function CityPage({ params }: { params: Promise<{ city: string }> }) {
   const { city } = await params;
   if (!validSlugs.has(city.toLowerCase())) {
     notFound();
   }
-  const { page } = await searchParams;
-  const currentPage = parseInt(page || "1");
   const adsPerPage = 12;
   
   const cityName = getDisplayCityName(city);
@@ -240,9 +229,7 @@ export default async function CityPage({ params, searchParams }: { params: Promi
 
   // Merge approved ads at the beginning
   const allCards = [...approvedCards, ...deterministicCards];
-  const paginatedCards = allCards.slice((currentPage - 1) * adsPerPage, currentPage * adsPerPage);
-  
-  const totalPages = Math.max(1, Math.ceil(allCards.length / adsPerPage));
+  const paginatedCards = allCards.slice(0, adsPerPage);
 
 
   // Helper: strip HTML tags for schema plain text
@@ -391,52 +378,14 @@ export default async function CityPage({ params, searchParams }: { params: Promi
         </div>
       )}
 
-      <section className="max-w-7xl mx-auto px-4 py-8">
-        <div className="flex justify-between items-center mb-6">
-          <h2 className="text-2xl text-gray-900">Featured Profiles in {cityName}</h2>
-          <span className="text-gray-500 text-sm">{totalAdsToShow} Ads Available (Page {currentPage}/{totalPages})</span>
-        </div>
-        
-        {paginatedCards.length > 0 ? (
-          <>
-            <div className="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 md:gap-6">
-              {paginatedCards.map((card, index) => {
-                 return (
-                   <AdCard 
-                    key={card.id}
-                    id={card.id}
-                    title={card.title}
-                    location={card.location}
-                    price={card.price}
-                    imagePath={card.imagePath}
-                    index={index}
-                    phone={card.phone}
-                  />
-                 );
-              })}
-            </div>
-
-            {/* Pagination Button */}
-            <div className="mt-12 flex justify-center">
-              {currentPage < totalPages ? (
-                <Link prefetch={false} href={`/call-girls/${city}?page=${currentPage + 1}`}
-                  className="bg-red-600 text-white px-8 py-3 rounded-full font-bold hover:bg-red-700 transition shadow-lg flex items-center gap-2">
-                  Show More Profiles (Page {currentPage + 1}) →
-                </Link>
-              ) : (
-                <Link prefetch={false} href={`/call-girls/${city}?page=1`}
-                  className="bg-gray-900 text-white px-8 py-3 rounded-full font-bold hover:bg-black transition shadow-lg">
-                  ← Back to First Page
-                </Link>
-              )}
-            </div>
-          </>
-        ) : (
-          <div className="bg-white p-8 text-center rounded-lg shadow-sm border border-gray-100">
-            <p className="text-gray-500">No ads found for {cityName} yet.</p>
-          </div>
-        )}
-      </section>
+      <PaginatedAdGrid
+        cards={allCards}
+        heading={`Featured Profiles in ${cityName}`}
+        totalAdsLabel={`${totalAdsToShow} Ads Available`}
+        emptyMessage={`No ads found for ${cityName} yet.`}
+        basePath={`/call-girls/${city}`}
+        adsPerPage={adsPerPage}
+      />
 
       <article className="max-w-4xl mx-auto px-4 py-12 prose prose-lg prose-red text-gray-800 border-t">
         <h2 className="text-2xl mb-4">{seoData.introHeading}</h2>
