@@ -7,6 +7,7 @@ import { generateEnhancedLocalBusinessSchema, generateBreadcrumbsSchema } from "
 import Link from "next/link";
 import type { Metadata } from "next";
 import { getDeterministicImagesPool, getNameFromId, getPriceFromId, getHash } from "@/lib/ad-logic";
+import { highlightCityKeywords } from "@/lib/seo-templates";
 import { cachedGetValue, getCachedApprovedAds } from "@/lib/kv";
 import { notFound } from "next/navigation";
 
@@ -199,21 +200,21 @@ function getMassageSeoData(cityName: string, state: string) {
     introHeading: parseSpintax(introHeading, hash),
     introText: parseSpintax(introText, hash),
     typesHeading: parseSpintax(typesHeading, hash),
-    typesText: parseSpintax(typesText, hash),
+    typesText: highlightCityKeywords(parseSpintax(typesText, hash), cityName, "massage"),
     bookingHeading: parseSpintax(bookingHeading, hash),
-    bookingText: parseSpintax(bookingText, hash),
+    bookingText: highlightCityKeywords(parseSpintax(bookingText, hash), cityName, "massage"),
     areasHeading: parseSpintax(areasHeading, hash),
-    areasText: parseSpintax(areasText, hash),
+    areasText: highlightCityKeywords(parseSpintax(areasText, hash), cityName, "massage"),
     rateHeading: parseSpintax(rateHeading, hash),
-    rateIntro: parseSpintax(rateIntro, hash),
+    rateIntro: highlightCityKeywords(parseSpintax(rateIntro, hash), cityName, "massage"),
     privacyHeading: parseSpintax(privacyHeading, hash),
-    privacyText: parseSpintax(privacyText, hash),
+    privacyText: highlightCityKeywords(parseSpintax(privacyText, hash), cityName, "massage"),
     faqHeading: parseSpintax(faqHeading, hash),
     faqs: faqs.map(faq => ({
       q: parseSpintax(faq.q, hash),
-      a: parseSpintax(faq.a, hash)
+      a: highlightCityKeywords(parseSpintax(faq.a, hash), cityName, "massage")
     })),
-    hindiText: parseSpintax(hinglishText, hash)
+    hindiText: highlightCityKeywords(parseSpintax(hinglishText, hash), cityName, "massage")
   };
 }
 

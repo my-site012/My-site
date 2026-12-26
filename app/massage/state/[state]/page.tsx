@@ -4,6 +4,7 @@ import PopularSearches from "@/components/PopularSearches";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getDeterministicImagesPool, getNameFromId, getPriceFromId, getContactNumber, getHash } from "@/lib/ad-logic";
+import { highlightCityKeywords } from "@/lib/seo-templates";
 import { cachedGetValue } from "@/lib/kv";
 import { notFound } from "next/navigation";
 
@@ -184,25 +185,25 @@ function getMassageStateSeoData(stateName: string) {
     metaDescription: parseSpintax(metaDescriptionTemplate, hash),
     metaKeywords,
     h1: parseSpintax(h1Template, hash),
-    heroSubtext: parseSpintax(heroSubtextTemplate, hash),
+    heroSubtext: highlightCityKeywords(parseSpintax(heroSubtextTemplate, hash), stateName, "massage"),
     introHeading: parseSpintax(introHeading, hash),
-    introText: parseSpintax(introText, hash),
+    introText: highlightCityKeywords(parseSpintax(introText, hash), stateName, "massage"),
     typesHeading: parseSpintax(typesHeading, hash),
-    typesText: parseSpintax(typesText, hash),
+    typesText: highlightCityKeywords(parseSpintax(typesText, hash), stateName, "massage"),
     bookingHeading: parseSpintax(bookingHeading, hash),
-    bookingText: parseSpintax(bookingText, hash),
+    bookingText: highlightCityKeywords(parseSpintax(bookingText, hash), stateName, "massage"),
     areasHeading: parseSpintax(areasHeading, hash),
-    areasText: parseSpintax(areasText, hash),
+    areasText: highlightCityKeywords(parseSpintax(areasText, hash), stateName, "massage"),
     rateHeading: parseSpintax(rateHeading, hash),
-    rateIntro: parseSpintax(rateIntro, hash),
+    rateIntro: highlightCityKeywords(parseSpintax(rateIntro, hash), stateName, "massage"),
     privacyHeading: parseSpintax(privacyHeading, hash),
-    privacyText: parseSpintax(privacyText, hash),
+    privacyText: highlightCityKeywords(parseSpintax(privacyText, hash), stateName, "massage"),
     faqHeading: parseSpintax(faqHeading, hash),
     faqs: faqs.map(faq => ({
       q: parseSpintax(faq.q, hash),
-      a: parseSpintax(faq.a, hash)
+      a: highlightCityKeywords(parseSpintax(faq.a, hash), stateName, "massage")
     })),
-    hindiText: parseSpintax(hinglishText, hash)
+    hindiText: highlightCityKeywords(parseSpintax(hinglishText, hash), stateName, "massage")
   };
 }
 

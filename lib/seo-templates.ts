@@ -101,6 +101,67 @@ export function parseSpintax(text: string, seed: number): string {
   return spun;
 }
 
+/**
+ * Safely bolds city/state SEO keyword phrases in HTML body strings without breaking tags or double-wrapping <strong>.
+ */
+export function highlightCityKeywords(
+  html: string,
+  locationName: string,
+  category: "call-girls" | "call-boys" | "massage" = "call-girls"
+): string {
+  if (!html || !locationName) return html;
+  const esc = locationName.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+  const phrasesByCat: Record<string, string[]> = {
+    "call-girls": [
+      `Call Girls in ${esc}`,
+      `Call Girl in ${esc}`,
+      `${esc} Call Girls Number`,
+      `${esc} Call Girls`,
+      `${esc} Call Girl`,
+      `Escort Service in ${esc}`,
+      `${esc} Escort Service`,
+      `Escorts in ${esc}`,
+      `${esc} Escorts`,
+    ],
+    "call-boys": [
+      `Call Boys in ${esc}`,
+      `Call Boy in ${esc}`,
+      `${esc} Call Boys`,
+      `${esc} Call Boy`,
+      `Male Escort Service in ${esc}`,
+      `Male Escorts in ${esc}`,
+      `${esc} Male Escorts`,
+      `Call Boy Service in ${esc}`,
+    ],
+    massage: [
+      `Full Body Massage in ${esc}`,
+      `Body Massage in ${esc}`,
+      `Massage Service in ${esc}`,
+      `${esc} Massage Service`,
+      `Female to Male Massage ${esc}`,
+      `B2B Massage in ${esc}`,
+      `Massage in ${esc}`,
+    ],
+  };
+
+  const pattern = new RegExp(`(${phrasesByCat[category].join("|")})`, "gi");
+  const parts = html.split(/(<[^>]+>)/g);
+  let strongDepth = 0;
+
+  return parts
+    .map((part) => {
+      if (part.startsWith("<")) {
+        if (/^<(strong|b)(\s|>)/i.test(part)) strongDepth++;
+        else if (/^<\/(strong|b)>/i.test(part)) strongDepth = Math.max(0, strongDepth - 1);
+        return part;
+      }
+      if (strongDepth > 0) return part;
+      return part.replace(pattern, '<strong class="font-bold">$1</strong>');
+    })
+    .join("");
+}
+
 export function getDefaultSeoData(cityName: string, state: string): CitySEOContent {
   const hash = getCityHash(cityName) + 31;
   
@@ -134,7 +195,7 @@ export function getDefaultSeoData(cityName: string, state: string): CitySEOConte
   const introTemplate = `<p class="mb-4">{Welcome to the updated directory for|Explore our trusted platform for|Discover genuine listings of|Connect directly with verified} <strong class="font-bold">Call Girls in ${cityName}</strong>, {designed for gentlemen seeking discreet and reliable companionship|offering private and memorable companion experiences|delivering authentic dating arrangements with complete privacy}. {Whether you are visiting ${cityName} for business travel|If you are staying in ${cityName} for work or leisure|As a local resident looking for quality company}, {our portal connects you directly with|you can instantly reach|our directory gives you direct access to} verified <strong class="font-bold">${cityName} Call Girls</strong>. {All profiles are self-managed by independent advertisers|Every listing features direct contact details|Communication stays direct without middlemen} with clear rates and real photos.</p>
 <p class="mb-4">{We follow a strict pay-after-meeting policy.|Payment transparency and client safety come first.|All bookings operate on direct in-person settlement.} {Never transfer any|Clients should avoid sending|Do not pay any} booking fee, registration charge, or security deposit online. Service charges are settled strictly face-to-face {after meeting your companion at your hotel or residence|upon arrival and verification at your chosen venue} in ${cityName}. {From business hotels in central hubs to private residential outcalls|Across all major neighborhoods and hotel zones in ${cityName}}, {independent companions provide warmth, discretion, and tailored company|providers ensure privacy and an unforgettable evening} around your schedule.</p>`;
 
-  const whyChooseHeadingTemplate = `Why Choose CallGirl4U for Call Girls in ${cityName}`;
+  const whyChooseHeadingTemplate = `Why Choose Call Girls in ${cityName} | ${cityName} Call Girls`;
 
   const whyChooseTemplate = `<p class="mb-4">{Finding trustworthy companion services requires privacy, safety, and authenticity.|Selecting a reliable escort directory demands complete transparency, safety, and direct communication.|When seeking companionship in ${cityName}, your safety, discretion, and peace of mind come first.} {Here is why gentlemen choose our|Explore why clients rely on our|Gentlemen and travelers trust our} directory for <strong class="font-bold">Call Girls in ${cityName}</strong>:</p>
 <ul class="list-disc pl-5 space-y-3 mb-6">
@@ -145,7 +206,7 @@ export function getDefaultSeoData(cityName: string, state: string): CitySEOConte
   <li><strong>Flexible In-Call & Out-Call Options:</strong> {Whether you prefer outcall service to 3-star, 4-star, or 5-star hotels|Prompt hotel doorstep outcalls across major hotel zones} in ${cityName} or private incall venues, providers accommodate your needs.</li>
 </ul>`;
 
-  const typesHeadingTemplate = `Popular Companion Categories Available in ${cityName}`;
+  const typesHeadingTemplate = `Popular ${cityName} Call Girls & Escort Service in ${cityName}`;
 
   const typesTemplate = `<div class="space-y-6 mb-8">
   <div>
@@ -189,21 +250,21 @@ export function getDefaultSeoData(cityName: string, state: string): CitySEOConte
   <li><strong>Meet & Pay in Cash:</strong> Meet your companion in a secure environment, verify her identity, and settle payment in cash upon arrival.</li>
 </ol>`;
 
-  const areasHeadingTemplate = `Local Area Coverage & Outcall Locations in ${cityName}`;
+  const areasHeadingTemplate = `Escort Service in ${cityName} | Local Area Coverage`;
 
   const areasTemplate = `<p class="mb-4">Our directory covers all prime commercial districts, residential sectors, hotel hubs, and transport centers throughout <strong class="font-bold">${cityName}</strong> and surrounding regions of ${state}. Whether staying at a 3-star business hotel, a 5-star luxury resort, or a private residence, independent companions offer prompt and discreet outcall doorstep service.</p>
 <p class="mb-4">Companions are familiar with key localities across <strong class="font-bold">${cityName}</strong>, ensuring punctual arrival and smooth meeting coordination. Always share accurate location details directly with your companion via <strong class="font-bold">${cityName} Call Girls Number</strong> for seamless service.</p>`;
 
-  const rateHeadingTemplate = `Call Girl Rates & Pricing Guide in ${cityName}`;
+  const rateHeadingTemplate = `Call Girls in ${cityName} Rates & Pricing Guide`;
 
   const rateIntroTemplate = `Companions in <strong class="font-bold">${cityName}</strong> offer transparent pricing structures based on category, duration, and service type. Below is an estimated pricing guide for reference:`;
 
-  const privacyHeadingTemplate = `Privacy, Security & Zero-Log Standards in ${cityName}`;
+  const privacyHeadingTemplate = `Discreet Escort Service in ${cityName} | Privacy & Zero-Log Standards`;
 
   const privacyTemplate = `<p class="mb-4">We prioritize your anonymity above all else. Our portal runs on a zero-log infrastructure: we do not require user account registration, track IP browsing histories, or store personal communication records.</p>
 <p class="mb-4">By settling payments directly upon meeting in <strong class="font-bold">${cityName}</strong>, bank statement trails and credit card records are completely eliminated, granting total discretion and peace of mind for both clients and independent companions.</p>`;
 
-  const faqHeadingTemplate = `Frequently Asked Questions | ${cityName} Call Girl Directory`;
+  const faqHeadingTemplate = `Frequently Asked Questions | Call Girls in ${cityName}`;
 
   const faq1_q = `Are call girl profiles in ${cityName} genuine and verified?`;
   const faq1_a = `Yes. Profiles published on our directory undergo manual screening to verify photo authenticity and active phone/<strong class="font-bold">${cityName} Call Girls Number</strong> details. Suspicious listings can be reported immediately using the 'Report Profile' option.`;
@@ -230,29 +291,29 @@ export function getDefaultSeoData(cityName: string, state: string): CitySEOConte
     metaDescription: parseSpintax(metaDescriptionTemplate, hash),
     metaKeywords: parseSpintax(metaKeywordsTemplate, hash),
     h1: parseSpintax(h1Template, hash),
-    heroSubtext: parseSpintax(heroSubtextTemplate, hash),
+    heroSubtext: highlightCityKeywords(parseSpintax(heroSubtextTemplate, hash), cityName, "call-girls"),
     introHeading: parseSpintax(introHeadingTemplate, hash),
-    introText: parseSpintax(introTemplate, hash),
+    introText: highlightCityKeywords(parseSpintax(introTemplate, hash), cityName, "call-girls"),
     whyChooseHeading: parseSpintax(whyChooseHeadingTemplate, hash),
-    whyChooseText: parseSpintax(whyChooseTemplate, hash),
+    whyChooseText: highlightCityKeywords(parseSpintax(whyChooseTemplate, hash), cityName, "call-girls"),
     typesHeading: parseSpintax(typesHeadingTemplate, hash),
-    typesText: parseSpintax(typesTemplate, hash),
+    typesText: highlightCityKeywords(parseSpintax(typesTemplate, hash), cityName, "call-girls"),
     bookingHeading: parseSpintax(bookingHeadingTemplate, hash),
-    bookingText: parseSpintax(bookingStepsTemplate, hash),
+    bookingText: highlightCityKeywords(parseSpintax(bookingStepsTemplate, hash), cityName, "call-girls"),
     areasHeading: parseSpintax(areasHeadingTemplate, hash),
-    areasText: parseSpintax(areasTemplate, hash),
+    areasText: highlightCityKeywords(parseSpintax(areasTemplate, hash), cityName, "call-girls"),
     rateHeading: parseSpintax(rateHeadingTemplate, hash),
-    rateIntro: parseSpintax(rateIntroTemplate, hash),
+    rateIntro: highlightCityKeywords(parseSpintax(rateIntroTemplate, hash), cityName, "call-girls"),
     privacyHeading: parseSpintax(privacyHeadingTemplate, hash),
-    privacyText: parseSpintax(privacyTemplate, hash),
+    privacyText: highlightCityKeywords(parseSpintax(privacyTemplate, hash), cityName, "call-girls"),
     faqHeading: parseSpintax(faqHeadingTemplate, hash),
     faqs: [
-      { q: parseSpintax(faq1_q, hash), a: parseSpintax(faq1_a, hash) },
-      { q: parseSpintax(faq2_q, hash), a: parseSpintax(faq2_a, hash) },
-      { q: parseSpintax(faq3_q, hash), a: parseSpintax(faq3_a, hash) },
-      { q: parseSpintax(faq4_q, hash), a: parseSpintax(faq4_a, hash) }
+      { q: parseSpintax(faq1_q, hash), a: highlightCityKeywords(parseSpintax(faq1_a, hash), cityName, "call-girls") },
+      { q: parseSpintax(faq2_q, hash), a: highlightCityKeywords(parseSpintax(faq2_a, hash), cityName, "call-girls") },
+      { q: parseSpintax(faq3_q, hash), a: highlightCityKeywords(parseSpintax(faq3_a, hash), cityName, "call-girls") },
+      { q: parseSpintax(faq4_q, hash), a: highlightCityKeywords(parseSpintax(faq4_a, hash), cityName, "call-girls") }
     ],
-    hindiText: parseSpintax(hinglishTemplate, hash),
+    hindiText: highlightCityKeywords(parseSpintax(hinglishTemplate, hash), cityName, "call-girls"),
     profiles: []
   };
 }

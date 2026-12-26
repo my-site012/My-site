@@ -258,12 +258,12 @@ export default async function CallBoyCityPage({ params }: { params: Promise<{ ci
 
       {/* SEO Content */}
       <article className="max-w-4xl mx-auto px-4 py-12 prose prose-lg prose-red text-gray-800 border-t">
-        <h2 className="text-2xl mb-4">Verified Male Companions &amp; Call Boys in {cityName}</h2>
+        <h2 className="text-2xl mb-4">Call Boys in {cityName} | {cityName} Call Boys &amp; Male Escort Service</h2>
         <p className="mb-6 leading-relaxed">
-          Explore India&apos;s updated directory for <strong>independent call boys in {cityName}</strong>. Whether you are seeking a friendly dinner partner, a travel companion, or a discreet evening date, our verified male profiles in {cityName} offer genuine photos and direct phone contact without agency interference.
+          Explore India&apos;s updated directory for <strong>Call Boys in {cityName}</strong> and <strong>{cityName} Call Boys</strong>. Whether you are seeking a friendly dinner partner, a travel companion, or <strong>Male Escort Service in {cityName}</strong>, our verified male profiles in {cityName} offer genuine photos and direct phone contact without agency interference.
         </p>
         <p className="mb-8 leading-relaxed">
-          All <strong>call boys in {cityName}</strong> are well-presented, respectful, and available for both private incalls and hotel outcalls across {state}. You can connect directly, confirm timing and rates upfront, and pay in cash only after meeting in person.
+          All <strong>Call Boys in {cityName}</strong> are well-presented, respectful, and available for both private incalls and hotel outcalls across {state}. You can connect directly with <strong>{cityName} Call Boys</strong>, confirm timing and rates upfront, and pay in cash only after meeting in person.
         </p>
 
         {/* What We Offer */}

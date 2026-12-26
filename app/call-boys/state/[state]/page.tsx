@@ -164,12 +164,12 @@ export default async function CallBoyStatePage({ params }: { params: Promise<{ s
 
           {/* SEO Article */}
           <article className="mt-16 prose prose-lg prose-red max-w-none text-gray-800 border-t pt-8">
-            <h2 className="text-2xl mb-4">Verified Male Companions &amp; Call Boys in {stateName}</h2>
+            <h2 className="text-2xl mb-4">Call Boys in {stateName} | {stateName} Call Boys &amp; Male Escort Service</h2>
             <p className="mb-6 leading-relaxed">
-              Explore our updated state directory for <strong>independent call boys across {stateName}</strong>. Whether you want a well-groomed date for a dinner evening, a travel companion, or private company, our verified male profiles across {stateName} feature real photos and direct contact.
+              Explore our updated state directory for <strong>Call Boys in {stateName}</strong> and <strong>{stateName} Call Boys</strong>. Whether you want a well-groomed date for a dinner evening, a travel companion, or <strong>Male Escort Service in {stateName}</strong>, our verified male profiles across {stateName} feature real photos and direct contact.
             </p>
             <p className="mb-8 leading-relaxed">
-              Listed <strong>call boys in {stateName}</strong> operate independently with transparent rates and a strict pay-after-meeting policy—no online advance or registration fee required.
+              Listed <strong>Call Boys in {stateName}</strong> operate independently with transparent rates and a strict pay-after-meeting policy—no online advance or registration fee required.
             </p>
 
             {/* Services Box */}

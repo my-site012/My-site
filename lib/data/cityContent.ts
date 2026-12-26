@@ -36,18 +36,18 @@ export const cityContentData: Record<string, CitySEOContent> = {
     metaKeywords: "Call Girls in Jaipur, Jaipur Call Girls, Escorts in Jaipur, Jaipur Escort Service, Independent Call Girls Jaipur, Malviya Nagar Escorts, Vaishali Nagar Call Girls, Tonk Road Call Girls",
     h1: "Call Girls in Jaipur | Verified Escorts & Independent Companions",
     heroSubtext: "Connect with verified independent call girls in Jaipur with direct contact numbers. Fast 30-minute doorstep and hotel outcall delivery across Malviya Nagar, Vaishali Nagar, Mansarovar, Tonk Road, C-Scheme, Sitapura, and Jagatpura.",
-    introHeading: "Verified Female Companions & Escort Service in Pink City Jaipur",
-    introText: "Welcome to the official Jaipur directory for independent female companions and escort services. Whether staying at luxury heritage hotels in C-Scheme, business hotels near Sitapura and Sanganer, or transit accommodations near Jaipur International Airport, our platform connects you directly with genuine local models, college companions, and VIP escorts without agency middlemen.",
-    whyChooseHeading: "Why Book Companions in Jaipur via CallGirl4U",
-    whyChooseText: `<p class="mb-4">Jaipur visitors and locals choose our directory for transparency, security, and direct provider communication:</p>
+    introHeading: "Call Girls in Jaipur & Verified Escort Service in Jaipur",
+    introText: "Welcome to the official Jaipur Call Girls directory for independent call girls in Jaipur and escort service in Jaipur. Whether staying at luxury heritage hotels in C-Scheme, business hotels near Sitapura and Sanganer, or transit accommodations near Jaipur International Airport, our platform connects you directly with genuine Jaipur Call Girls, college models, and VIP escorts without agency middlemen.",
+    whyChooseHeading: "Why Book Call Girls in Jaipur via CallGirl4U",
+    whyChooseText: `<p class="mb-4">Jaipur visitors and locals choose our Jaipur Call Girls and escort service in Jaipur for transparency, security, and direct provider communication:</p>
 <ul class="list-disc pl-5 space-y-2 mb-4">
   <li><strong>Pay After Meeting:</strong> Settle payment in person only after meeting your companion in your hotel room or private residence.</li>
   <li><strong>Zero Advance Deposit:</strong> Avoid online payment fraud, prepaid gift card scams, or fake medical registration fees.</li>
   <li><strong>Prompt Local Outcalls:</strong> Fast 30-minute doorstep arrival across Malviya Nagar, Vaishali Nagar, Raja Park, Mansarovar, MI Road, and Airport zones.</li>
   <li><strong>Direct Contact:</strong> Chat directly via WhatsApp or phone with self-managed independent providers.</li>
 </ul>`,
-    typesHeading: "Popular Companion Categories in Jaipur",
-    typesText: `Explore diverse female companion profiles in Jaipur:
+    typesHeading: "Popular Jaipur Call Girls & Escort Service in Jaipur Categories",
+    typesText: `Explore diverse Call Girls in Jaipur and Jaipur Call Girls profiles:
 <ul class="list-disc pl-5 space-y-2 mt-2">
   <li><strong>College Models:</strong> Young, enthusiastic companions for friendly coffee dates, sightseeing in Pink City, and casual outings.</li>
   <li><strong>Mature Housewife Companions:</strong> Warm, attentive companions for soothing conversations and relaxed Girlfriend Experience (GFE) meetings.</li>
@@ -60,13 +60,13 @@ export const cityContentData: Record<string, CitySEOContent> = {
   <li>Confirm meeting time, hotel room or residence location, and session expectations.</li>
   <li>Meet face-to-face and complete payment in cash after verification.</li>
 </ol>`,
-    areasHeading: "Jaipur Neighborhood & Hotel Outcall Coverage",
-    areasText: "Doorstep delivery covers all key Jaipur localities: Malviya Nagar, Vaishali Nagar, Jagatpura, Sitapura Industrial Area, C-Scheme, Tonk Road, Ajmer Road (200 Feet Bypass), Mansarovar, Gopalpura, Sanganer, Raja Park, Bani Park, and Jaipur International Airport hotel clusters.",
-    rateHeading: "Jaipur Companion Pricing & Rates Guide",
-    rateIntro: "Standard rates in Jaipur range between ₹3,000 to ₹10,000 depending on session duration (1 hour, 2 hours, or overnight stay) and companion category. Direct payment on arrival | never pay any advance booking charge.",
-    privacyHeading: "Discreet & Confidential Booking in Jaipur",
-    privacyText: "Your privacy is protected with complete discretion. We do not store client search history or personal contact numbers, ensuring confidential companion bookings with peace of mind.",
-    faqHeading: "Frequently Asked Questions | Jaipur Call Girls Directory",
+    areasHeading: "Escort Service in Jaipur | Neighborhood & Hotel Coverage",
+    areasText: "Doorstep escort service in Jaipur covers all key Jaipur localities: Malviya Nagar, Vaishali Nagar, Jagatpura, Sitapura Industrial Area, C-Scheme, Tonk Road, Ajmer Road (200 Feet Bypass), Mansarovar, Gopalpura, Sanganer, Raja Park, Bani Park, and Jaipur International Airport hotel clusters.",
+    rateHeading: "Jaipur Call Girls Pricing & Rates Guide",
+    rateIntro: "Standard rates for Call Girls in Jaipur range between ₹3,000 to ₹10,000 depending on session duration (1 hour, 2 hours, or overnight stay) and companion category. Direct payment on arrival | never pay any advance booking charge.",
+    privacyHeading: "Discreet Escort Service in Jaipur | Confidential Booking",
+    privacyText: "Your privacy is protected with complete discretion when booking Jaipur Call Girls. We do not store client search history or personal contact numbers, ensuring confidential escort service in Jaipur with peace of mind.",
+    faqHeading: "Frequently Asked Questions | Call Girls in Jaipur",
     faqs: [
       { q: "Are call girl profiles in Jaipur verified with real photos?", a: "Yes. Profiles undergo photo and contact verification so you can connect directly with authentic independent companions." },
       { q: "Do I need to pay any advance fee before meeting in Jaipur?", a: "No. Never pay any advance, hotel card booking fee, or registration deposit online. Always pay directly in cash after meeting your companion." },
@@ -83,15 +83,15 @@ export const cityContentData: Record<string, CitySEOContent> = {
     metaKeywords: "Delhi Call Girls, Call Girl in Delhi, Independent Companions Delhi, Delhi Escort Service, South Delhi Escorts, Aerocity Call Girls",
     h1: "Call Girls in Delhi NCR | Verified Independent Companions",
     heroSubtext: "Browse verified independent call girls across Delhi NCR including South Delhi, Connaught Place, Aerocity, Dwarka, and Rohini. Direct booking with zero advance payment.",
-    introHeading: "Verified Female Companions in Delhi NCR",
-    introText: "Welcome to CallGirl4U's Delhi directory. Find verified independent companions available 24/7 across South Delhi, Central Delhi, West Delhi, and Aerocity hotel hubs. Enjoy direct provider contact with zero deposit demands.",
-    whyChooseHeading: "Why Choose CallGirl4U in Delhi",
+    introHeading: "Call Girls in Delhi NCR & Escort Service in Delhi",
+    introText: "Welcome to CallGirl4U's Delhi Call Girls directory. Find verified independent call girls in Delhi available 24/7 across South Delhi, Central Delhi, West Delhi, and Aerocity hotel hubs. Enjoy direct escort service in Delhi with zero deposit demands.",
+    whyChooseHeading: "Why Choose Call Girls in Delhi via CallGirl4U",
     whyChooseText: `<ul class="list-disc pl-5 space-y-2 mb-4">
   <li><strong>Pay After Meeting:</strong> No advance booking charges or upfront deposit.</li>
   <li><strong>Verified Independent Profiles:</strong> Direct access to genuine local models.</li>
   <li><strong>Discreet Hotel Outcalls:</strong> Fast doorstep delivery to hotels in Aerocity, Saket, and CP.</li>
 </ul>`,
-    typesHeading: "Categories Available in Delhi",
+    typesHeading: "Popular Delhi Call Girls & Escort Service in Delhi Categories",
     typesText: `Choose from college companions, mature housewives, high-profile independent models, and VIP Russian escorts for 5-star hotel bookings.`,
     bookingHeading: "Booking Guide for Delhi",
     bookingText: `Select a profile, connect via Contact, confirm your hotel room or residence location, and pay directly in cash after meeting.`,
@@ -116,15 +116,15 @@ export const cityContentData: Record<string, CitySEOContent> = {
     metaKeywords: "Mumbai Call Girls, Call Girl in Mumbai, Bandra Escorts, Andheri Call Girls, Independent Companions Mumbai",
     h1: "Call Girls in Mumbai | Verified Independent Companions",
     heroSubtext: "Discover verified independent companions across Mumbai including Bandra, Andheri, Juhu, Powai, and South Mumbai. Direct booking with zero advance payment.",
-    introHeading: "Verified Female Companions in Mumbai",
-    introText: "Connect directly with verified independent companions in Mumbai without middleman commissions. Listings cover corporate event dates, hotel outcalls, and private arrangements.",
-    whyChooseHeading: "Why Book in Mumbai via CallGirl4U",
+    introHeading: "Call Girls in Mumbai & Escort Service in Mumbai",
+    introText: "Connect directly with verified independent Mumbai Call Girls and escort service in Mumbai without middleman commissions. Listings for Call Girls in Mumbai cover corporate event dates, hotel outcalls, and private arrangements.",
+    whyChooseHeading: "Why Book Call Girls in Mumbai via CallGirl4U",
     whyChooseText: `<ul class="list-disc pl-5 space-y-2 mb-4">
   <li><strong>Cash Payment on Meeting:</strong> Pay face-to-face after meeting your companion.</li>
   <li><strong>Verified Models:</strong> Authenticated photos and direct numbers.</li>
   <li><strong>Prompt Doorstep Delivery:</strong> Outcall service across Suburbs and Town.</li>
 </ul>`,
-    typesHeading: "Companion Categories in Mumbai",
+    typesHeading: "Popular Mumbai Call Girls & Escort Service Categories",
     typesText: "Featuring high-profile fashion models, college companions, mature ladies, and elite VIP escorts.",
     bookingHeading: "How to Book in Mumbai",
     bookingText: "Browse Mumbai listings, click Contact, confirm meeting venue, and pay in cash after meeting.",
@@ -148,16 +148,16 @@ export const cityContentData: Record<string, CitySEOContent> = {
     metaKeywords: "Surat Call Girls, Call Girl in Surat, Vesu Escorts, Piplod Call Girls, Independent Companions Surat",
     h1: "Call Girls in Surat | Verified Independent Companions",
     heroSubtext: "Browse genuine independent call girls across Surat including Vesu, Piplod, Adajan, Varachha, and Ring Road. Direct booking with zero advance payment.",
-    introHeading: "Verified Female Companions in Surat",
-    introText: "Connect with independent models and female companions in Surat, Gujarat. Enjoy direct Contact messaging, transparent pricing, and direct face-to-face payment.",
-    whyChooseHeading: "Why Book Companions in Surat",
+    introHeading: "Call Girls in Surat & Escort Service in Surat",
+    introText: "Connect with independent Surat Call Girls and escort service in Surat, Gujarat. Enjoy direct contact with Call Girls in Surat, transparent pricing, and direct face-to-face payment.",
+    whyChooseHeading: "Why Book Call Girls in Surat",
     whyChooseText: `<ul class="list-disc pl-5 space-y-2 mb-4">
   <li><strong>Pay After Meeting:</strong> Settle payment face-to-face only after meeting.</li>
   <li><strong>Zero Advance Deposit:</strong> Never transfer money online before meeting.</li>
   <li><strong>Direct Provider Access:</strong> Chat directly with self-managed independent providers.</li>
   <li><strong>Discreet Hotel Outcalls:</strong> Fast doorstep delivery across major Surat hotels.</li>
 </ul>`,
-    typesHeading: "Surat Companion Categories",
+    typesHeading: "Popular Surat Call Girls Categories",
     typesText: "College models, housewives, and VIP companions available for private hotel dates.",
     bookingHeading: "Surat Booking Steps",
     bookingText: "Select a Surat companion profile, send a message, agree on location, and pay cash after meeting.",
@@ -181,15 +181,15 @@ export const cityContentData: Record<string, CitySEOContent> = {
     metaKeywords: "Ahmedabad Call Girls, Call Girl in Ahmedabad, SG Highway Escorts, Satellite Call Girls, Independent Companions Ahmedabad",
     h1: "Call Girls in Ahmedabad | Verified Independent Companions",
     heroSubtext: "Discover verified independent call girls across Ahmedabad including SG Highway, Satellite, Bodakdev, Prahlad Nagar, and Vastrapur. Zero advance payment.",
-    introHeading: "Verified Female Companions in Ahmedabad",
-    introText: "Welcome to CallGirl4U's Ahmedabad directory. Connect directly with independent models and female escorts for hotel and residential outcalls across Ahmedabad.",
-    whyChooseHeading: "Why Choose CallGirl4U in Ahmedabad",
+    introHeading: "Call Girls in Ahmedabad & Escort Service in Ahmedabad",
+    introText: "Welcome to CallGirl4U's Ahmedabad Call Girls directory. Connect directly with independent call girls in Ahmedabad and escort service in Ahmedabad for hotel and residential outcalls.",
+    whyChooseHeading: "Why Choose Call Girls in Ahmedabad",
     whyChooseText: `<ul class="list-disc pl-5 space-y-2 mb-4">
   <li><strong>Pay After Meeting:</strong> No advance payments or online registration charges.</li>
   <li><strong>Verified Models:</strong> Manual photo verification for complete authenticity.</li>
   <li><strong>Discreet Meetings:</strong> Prompt outcall delivery to hotels along SG Highway and Airport Road.</li>
 </ul>`,
-    typesHeading: "Available Categories in Ahmedabad",
+    typesHeading: "Popular Ahmedabad Call Girls Categories",
     typesText: "College student companions, mature housewives, and high-profile VIP escorts.",
     bookingHeading: "Ahmedabad Booking Steps",
     bookingText: "Choose a profile, click Contact, confirm meeting details, and pay in cash after meeting.",
@@ -213,15 +213,15 @@ export const cityContentData: Record<string, CitySEOContent> = {
     metaKeywords: "Pune Call Girls, Call Girl in Pune, Viman Nagar Escorts, Koregaon Park Call Girls, Hinjewadi Escorts",
     h1: "Call Girls in Pune | Verified Independent Companions",
     heroSubtext: "Browse verified independent call girls across Pune including Viman Nagar, Koregaon Park, Baner, Hinjawadi, and Wakad. Direct contact with zero advance.",
-    introHeading: "Verified Female Companions in Pune",
-    introText: "Connect with genuine independent companions in Pune. Ideal for corporate travelers and residents seeking discreet dates in IT hubs and luxury hotel zones.",
-    whyChooseHeading: "Why Choose CallGirl4U in Pune",
+    introHeading: "Call Girls in Pune & Escort Service in Pune",
+    introText: "Connect with genuine independent Pune Call Girls and escort service in Pune. Ideal for corporate travelers and residents seeking discreet Call Girls in Pune in IT hubs and luxury hotel zones.",
+    whyChooseHeading: "Why Choose Call Girls in Pune",
     whyChooseText: `<ul class="list-disc pl-5 space-y-2 mb-4">
   <li><strong>Pay After Meeting:</strong> Never pay any deposit or booking fee online.</li>
   <li><strong>Direct Access:</strong> Connect directly with independent models.</li>
   <li><strong>Fast IT Hub Outcalls:</strong> Quick delivery to Hinjawadi, Baner, and Viman Nagar hotels.</li>
 </ul>`,
-    typesHeading: "Pune Companion Categories",
+    typesHeading: "Popular Pune Call Girls Categories",
     typesText: "College students, mature ladies, and elite VIP companions for corporate dinner dates.",
     bookingHeading: "Pune Booking Steps",
     bookingText: "Select a profile, send a text message, agree on venue details, and complete payment in cash after meeting.",
@@ -245,15 +245,15 @@ export const cityContentData: Record<string, CitySEOContent> = {
     metaKeywords: "Bangalore Call Girls, Call Girl in Bangalore, Indiranagar Escorts, Koramangala Call Girls, Whitefield Escorts",
     h1: "Call Girls in Bangalore | Verified Independent Companions",
     heroSubtext: "Discover verified independent call girls across Bangalore (Bengaluru) including Indiranagar, Koramangala, Whitefield, HSR Layout, and MG Road.",
-    introHeading: "Verified Female Companions in Bangalore",
-    introText: "Welcome to CallGirl4U's Bangalore directory. Connect directly with independent models and female escorts across Silicon Valley's top neighborhoods.",
-    whyChooseHeading: "Why Book in Bangalore via CallGirl4U",
+    introHeading: "Call Girls in Bangalore & Escort Service in Bangalore",
+    introText: "Welcome to CallGirl4U's Bangalore Call Girls directory. Connect directly with independent call girls in Bangalore and escort service in Bangalore across Silicon Valley's top neighborhoods.",
+    whyChooseHeading: "Why Book Call Girls in Bangalore",
     whyChooseText: `<ul class="list-disc pl-5 space-y-2 mb-4">
   <li><strong>Pay After Meeting:</strong> No advance payments or prepaid card fees.</li>
   <li><strong>Direct Booking:</strong> Zero middleman commissions.</li>
   <li><strong>Silicon Valley Coverage:</strong> Doorstep delivery to luxury hotels in Indiranagar, MG Road, and Electronic City.</li>
 </ul>`,
-    typesHeading: "Bangalore Companion Categories",
+    typesHeading: "Popular Bangalore Call Girls Categories",
     typesText: "College student companions, sophisticated independent models, and VIP international escorts.",
     bookingHeading: "Bangalore Booking Guide",
     bookingText: "Pick a companion profile, contact directly, confirm meeting location, and pay cash face-to-face.",
@@ -277,15 +277,15 @@ export const cityContentData: Record<string, CitySEOContent> = {
     metaKeywords: "Bengaluru Call Girls, Call Girl in Bengaluru, Indiranagar Escorts, Koramangala Call Girls, Whitefield Escorts",
     h1: "Call Girls in Bengaluru | Verified Independent Companions",
     heroSubtext: "Browse verified independent companions across Bengaluru including Indiranagar, Koramangala, Whitefield, HSR Layout, and MG Road.",
-    introHeading: "Verified Female Companions in Bengaluru",
-    introText: "Connect with genuine independent companions in Bengaluru. Enjoy transparent pricing and direct contact with zero advance deposit.",
-    whyChooseHeading: "Why Choose CallGirl4U in Bengaluru",
+    introHeading: "Call Girls in Bengaluru & Escort Service in Bengaluru",
+    introText: "Connect with genuine independent Bengaluru Call Girls and escort service in Bengaluru. Enjoy transparent pricing and direct contact with Call Girls in Bengaluru with zero advance deposit.",
+    whyChooseHeading: "Why Choose Call Girls in Bengaluru",
     whyChooseText: `<ul class="list-disc pl-5 space-y-2 mb-4">
   <li><strong>Pay After Meeting:</strong> Pay face-to-face only after meeting your companion.</li>
   <li><strong>Verified Models:</strong> Manual photo verification for authenticity.</li>
   <li><strong>Prompt Hotel Outcalls:</strong> Service across major tech parks and hotel zones.</li>
 </ul>`,
-    typesHeading: "Available Categories in Bengaluru",
+    typesHeading: "Popular Bengaluru Call Girls Categories",
     typesText: "College models, housewives, and VIP escorts for hotel dates.",
     bookingHeading: "Bengaluru Booking Steps",
     bookingText: "Select a profile, send a text message, agree on venue details, and pay cash after meeting.",
@@ -309,15 +309,15 @@ export const cityContentData: Record<string, CitySEOContent> = {
     metaKeywords: "Kolkata Call Girls, Call Girl in Kolkata, Salt Lake Escorts, Park Street Call Girls, New Town Escorts",
     h1: "Call Girls in Kolkata | Verified Independent Companions",
     heroSubtext: "Discover verified independent call girls across Kolkata including Salt Lake, Park Street, Rajarhat New Town, Ballygunge, and EM Bypass.",
-    introHeading: "Verified Female Companions in City of Joy Kolkata",
-    introText: "Welcome to CallGirl4U's Kolkata directory. Connect directly with genuine independent companions across Kolkata without middleman charges.",
-    whyChooseHeading: "Why Choose CallGirl4U in Kolkata",
+    introHeading: "Call Girls in Kolkata & Escort Service in Kolkata",
+    introText: "Welcome to CallGirl4U's Kolkata Call Girls directory. Connect directly with genuine independent call girls in Kolkata and escort service in Kolkata without middleman charges.",
+    whyChooseHeading: "Why Choose Call Girls in Kolkata",
     whyChooseText: `<ul class="list-disc pl-5 space-y-2 mb-4">
   <li><strong>Pay After Meeting:</strong> No upfront deposit or online booking fee.</li>
   <li><strong>Verified Independent Profiles:</strong> Direct access to local models.</li>
   <li><strong>Discreet Hotel Delivery:</strong> Fast outcall service to Park Street, Salt Lake, and Airport hotel zones.</li>
 </ul>`,
-    typesHeading: "Categories Available in Kolkata",
+    typesHeading: "Popular Kolkata Call Girls Categories",
     typesText: "College companions, mature housewife companions, and VIP models.",
     bookingHeading: "Kolkata Booking Guide",
     bookingText: "Pick a companion profile, chat via Contact, confirm your hotel room location, and pay cash face-to-face.",
@@ -341,15 +341,15 @@ export const cityContentData: Record<string, CitySEOContent> = {
     metaKeywords: "Hyderabad Call Girls, Call Girl in Hyderabad, HITECH City Escorts, Gachibowli Call Girls, Jubilee Hills Escorts",
     h1: "Call Girls in Hyderabad | Verified Independent Companions",
     heroSubtext: "Browse verified independent call girls across Hyderabad including HITECH City, Gachibowli, Jubilee Hills, Banjara Hills, and Madhapur.",
-    introHeading: "Verified Female Companions in Hyderabad",
-    introText: "Connect directly with verified independent companions in Cyberabad and Hyderabad. Browse active listings with direct contact and zero advance fees.",
-    whyChooseHeading: "Why Choose CallGirl4U in Hyderabad",
+    introHeading: "Call Girls in Hyderabad & Escort Service in Hyderabad",
+    introText: "Connect directly with verified independent Hyderabad Call Girls and escort service in Hyderabad. Browse active listings for Call Girls in Hyderabad with direct contact and zero advance fees.",
+    whyChooseHeading: "Why Choose Call Girls in Hyderabad",
     whyChooseText: `<ul class="list-disc pl-5 space-y-2 mb-4">
   <li><strong>Pay After Meeting:</strong> Pay face-to-face after meeting your companion.</li>
   <li><strong>Direct Booking:</strong> Connect directly with self-managed providers.</li>
   <li><strong>IT Hub Hotel Delivery:</strong> Fast outcall service to Gachibowli, HITECH City, and Financial District.</li>
 </ul>`,
-    typesHeading: "Hyderabad Companion Categories",
+    typesHeading: "Popular Hyderabad Call Girls Categories",
     typesText: "College student models, housewife companions, and elite VIP escorts.",
     bookingHeading: "Hyderabad Booking Steps",
     bookingText: "Choose a profile, click Contact, confirm meeting details, and pay in cash after meeting.",
@@ -373,15 +373,15 @@ export const cityContentData: Record<string, CitySEOContent> = {
     metaKeywords: "Goa Call Girls, Call Girl in Goa, Calangute Escorts, Baga Call Girls, Panaji Escorts, Russian Escorts Goa",
     h1: "Call Girls in Goa | Verified Independent Beach Companions",
     heroSubtext: "Discover verified independent call girls across Goa including Calangute, Baga, Candolim, Anjuna, Colva, and Panaji. Zero advance deposit.",
-    introHeading: "Verified Female Companions in Goa",
-    introText: "Welcome to CallGirl4U's Goa directory. Connect directly with independent beach companions, college models, and VIP Russian escorts during your vacation in Goa.",
-    whyChooseHeading: "Why Book Companions in Goa",
+    introHeading: "Call Girls in Goa & Escort Service in Goa",
+    introText: "Welcome to CallGirl4U's Goa Call Girls directory. Connect directly with independent call girls in Goa, college models, and VIP escort service in Goa during your vacation.",
+    whyChooseHeading: "Why Book Call Girls in Goa",
     whyChooseText: `<ul class="list-disc pl-5 space-y-2 mb-4">
   <li><strong>Pay After Meeting:</strong> Never pay any online deposit or booking fee while on holiday.</li>
   <li><strong>Vacation Doorstep Service:</strong> Fast delivery to beach resorts and private villas.</li>
   <li><strong>Direct Contact:</strong> Connect directly with independent models.</li>
 </ul>`,
-    typesHeading: "Goa Companion Categories",
+    typesHeading: "Popular Goa Call Girls Categories",
     typesText: "Beach companions, college models, and VIP Russian escorts for resort dates.",
     bookingHeading: "Goa Booking Steps",
     bookingText: "Pick a companion profile, message on Contact, confirm resort/hotel room details, and pay in cash after meeting.",
@@ -405,15 +405,15 @@ export const cityContentData: Record<string, CitySEOContent> = {
     metaKeywords: "Panaji Call Girls, Call Girl in Panaji, Miramar Escorts, Dona Paula Call Girls, Independent Companions Panaji",
     h1: "Call Girls in Panaji | Verified Independent Companions",
     heroSubtext: "Browse verified independent call girls in Panaji, Miramar, Dona Paula, and Miramar Beach. Zero advance payment.",
-    introHeading: "Verified Female Companions in Panaji",
-    introText: "Connect directly with independent companions in Panaji city. Enjoy transparent pricing and direct booking.",
-    whyChooseHeading: "Why Choose CallGirl4U in Panaji",
+    introHeading: "Call Girls in Panaji & Escort Service in Panaji",
+    introText: "Connect directly with independent Panaji Call Girls and escort service in Panaji city. Enjoy transparent pricing and direct booking for Call Girls in Panaji.",
+    whyChooseHeading: "Why Choose Call Girls in Panaji",
     whyChooseText: `<ul class="list-disc pl-5 space-y-2 mb-4">
   <li><strong>Zero Advance Deposit:</strong> Pay cash face-to-face only.</li>
   <li><strong>Direct Provider Chat:</strong> Instant Contact messaging.</li>
   <li><strong>Capital City Outcalls:</strong> Service across Panaji hotels and guest houses.</li>
 </ul>`,
-    typesHeading: "Panaji Companion Categories",
+    typesHeading: "Popular Panaji Call Girls Categories",
     typesText: "College models, mature ladies, and VIP companions.",
     bookingHeading: "Panaji Booking Steps",
     bookingText: "Select a profile, message on Contact, confirm venue, and pay cash after meeting.",
@@ -437,15 +437,15 @@ export const cityContentData: Record<string, CitySEOContent> = {
     metaKeywords: "Chandigarh Call Girls, Call Girl in Chandigarh, Mohali Escorts, Zirakpur Call Girls, Sector 17 Escorts",
     h1: "Call Girls in Chandigarh | Verified Independent Companions",
     heroSubtext: "Browse verified independent call girls across Chandigarh Tri-City including Mohali, Zirakpur, Panchkula, and Sector 17/35. Zero advance payment.",
-    introHeading: "Verified Female Companions in Chandigarh Tri-City",
-    introText: "Welcome to CallGirl4U's Chandigarh directory. Connect directly with independent companions across Chandigarh, Mohali, and Zirakpur with zero deposit demands.",
-    whyChooseHeading: "Why Choose CallGirl4U in Chandigarh",
+    introHeading: "Call Girls in Chandigarh & Escort Service in Chandigarh",
+    introText: "Welcome to CallGirl4U's Chandigarh Call Girls directory. Connect directly with independent call girls in Chandigarh and escort service in Chandigarh across Mohali and Zirakpur with zero deposit demands.",
+    whyChooseHeading: "Why Choose Call Girls in Chandigarh",
     whyChooseText: `<ul class="list-disc pl-5 space-y-2 mb-4">
   <li><strong>Pay After Meeting:</strong> No advance booking charges or upfront deposit.</li>
   <li><strong>Verified Tri-City Profiles:</strong> Direct access to genuine local models.</li>
   <li><strong>Prompt Hotel Outcalls:</strong> Fast doorstep delivery to hotels in Sector 17, 35, Mohali, and Zirakpur.</li>
 </ul>`,
-    typesHeading: "Chandigarh Companion Categories",
+    typesHeading: "Popular Chandigarh Call Girls Categories",
     typesText: "College student companions, mature housewives, and VIP models.",
     bookingHeading: "Chandigarh Booking Guide",
     bookingText: "Select a profile, send a text message, agree on hotel details, and pay cash face-to-face.",
@@ -469,15 +469,15 @@ export const cityContentData: Record<string, CitySEOContent> = {
     metaKeywords: "Jodhpur Call Girls, Call Girl in Jodhpur, Ratanada Escorts, Sardarpura Call Girls, Independent Companions Jodhpur",
     h1: "Call Girls in Jodhpur | Verified Independent Companions",
     heroSubtext: "Discover verified independent call girls in Jodhpur including Ratanada, Sardarpura, Paota, Shastri Nagar, and Airport Road.",
-    introHeading: "Verified Female Companions in Sun City Jodhpur",
-    introText: "Connect directly with independent companions in Jodhpur without agency markups. Browse active profiles with authentic photos and direct numbers.",
-    whyChooseHeading: "Why Book Companions in Jodhpur",
+    introHeading: "Call Girls in Jodhpur & Escort Service in Jodhpur",
+    introText: "Connect directly with independent Jodhpur Call Girls and escort service in Jodhpur without agency markups. Browse active Call Girls in Jodhpur profiles with authentic photos and direct numbers.",
+    whyChooseHeading: "Why Book Call Girls in Jodhpur",
     whyChooseText: `<ul class="list-disc pl-5 space-y-2 mb-4">
   <li><strong>Pay After Meeting:</strong> Pay face-to-face only after meeting.</li>
   <li><strong>Zero Advance Deposit:</strong> Avoid prepaid card scams completely.</li>
   <li><strong>Fast Hotel Delivery:</strong> Outcall service across Ratanada and Circuit House Road hotels.</li>
 </ul>`,
-    typesHeading: "Jodhpur Companion Categories",
+    typesHeading: "Popular Jodhpur Call Girls Categories",
     typesText: "College models, mature housewife companions, and VIP escorts.",
     bookingHeading: "Jodhpur Booking Guide",
     bookingText: "Choose a profile, contact directly, confirm meeting details, and pay cash after meeting.",
@@ -501,15 +501,15 @@ export const cityContentData: Record<string, CitySEOContent> = {
     metaKeywords: "Udaipur Call Girls, Call Girl in Udaipur, Hiran Magri Escorts, Sukher Call Girls, Lake City Escorts",
     h1: "Call Girls in Udaipur | Verified Independent Lake City Companions",
     heroSubtext: "Browse verified independent call girls across Udaipur including Hiran Magri, Sukher, Panchwati, Fateh Sagar, and Fatehpura.",
-    introHeading: "Verified Female Companions in Lake City Udaipur",
-    introText: "Welcome to CallGirl4U's Udaipur directory. Connect with verified independent companions during your heritage stay or business trip in Udaipur.",
-    whyChooseHeading: "Why Choose CallGirl4U in Udaipur",
+    introHeading: "Call Girls in Udaipur & Escort Service in Udaipur",
+    introText: "Welcome to CallGirl4U's Udaipur Call Girls directory. Connect with verified independent call girls in Udaipur and escort service in Udaipur during your heritage stay or business trip.",
+    whyChooseHeading: "Why Choose Call Girls in Udaipur",
     whyChooseText: `<ul class="list-disc pl-5 space-y-2 mb-4">
   <li><strong>Pay After Meeting:</strong> No advance booking charges or deposit demands.</li>
   <li><strong>Direct Booking:</strong> Connect directly with self-managed providers.</li>
   <li><strong>Resort Doorstep Service:</strong> Fast delivery to hotels and resorts around Lake Pichola and Fateh Sagar.</li>
 </ul>`,
-    typesHeading: "Udaipur Companion Categories",
+    typesHeading: "Popular Udaipur Call Girls Categories",
     typesText: "College companions, mature housewives, and VIP models for resort dates.",
     bookingHeading: "Udaipur Booking Steps",
     bookingText: "Select a profile, send a message, agree on hotel details, and pay cash face-to-face.",

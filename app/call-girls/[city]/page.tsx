@@ -22,7 +22,7 @@ export async function generateStaticParams() {
   return [...cities, ...overrides, ...extended].map(city => ({ city }));
 }
 
-import { getCitySeo, getDefaultSeoData } from "@/lib/seo-templates";
+import { getCitySeo, getDefaultSeoData, highlightCityKeywords } from "@/lib/seo-templates";
 
 // Jaipur sub-areas — slug → raw area name mapping
 const JAIPUR_SUB_SLUGS: Record<string, string> = {
@@ -145,10 +145,27 @@ function getMergedSeoData(cityName: string, state: string, citySlug: string): Ci
 
   if (!customData) return defaultSeo;
 
-  return {
+  const merged: CitySEOContent = {
     ...defaultSeo,
     ...customData,
     faqs: customData.faqs && customData.faqs.length > 0 ? customData.faqs : defaultSeo.faqs,
+  };
+
+  return {
+    ...merged,
+    heroSubtext: highlightCityKeywords(merged.heroSubtext, cityName, "call-girls"),
+    introText: highlightCityKeywords(merged.introText, cityName, "call-girls"),
+    whyChooseText: highlightCityKeywords(merged.whyChooseText, cityName, "call-girls"),
+    typesText: highlightCityKeywords(merged.typesText, cityName, "call-girls"),
+    bookingText: highlightCityKeywords(merged.bookingText, cityName, "call-girls"),
+    areasText: highlightCityKeywords(merged.areasText, cityName, "call-girls"),
+    rateIntro: highlightCityKeywords(merged.rateIntro, cityName, "call-girls"),
+    privacyText: highlightCityKeywords(merged.privacyText, cityName, "call-girls"),
+    faqs: merged.faqs.map(f => ({
+      q: f.q,
+      a: highlightCityKeywords(f.a, cityName, "call-girls"),
+    })),
+    hindiText: highlightCityKeywords(merged.hindiText, cityName, "call-girls"),
   };
 }
 
