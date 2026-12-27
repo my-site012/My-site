@@ -8,7 +8,7 @@ interface PopularSearchesProps {
 }
 
 /**
- * Renders 7 popular search keyword pills for each city or state page.
+ * Renders 10 popular search keyword pills for each city or state page.
  */
 export default function PopularSearches({
   locationName,
@@ -25,8 +25,11 @@ export default function PopularSearches({
       `${loc} escorts`,
       `${loc} call girl`,
       `${loc} call girls number`,
-      `${loc} hot girls`,
-      `call girl in ${loc}`,
+      `${loc} call girl whatsapp number`,
+      `cheap call girls in ${loc}`,
+      `independent call girls in ${loc}`,
+      `high profile call girls in ${loc}`,
+      `local call girls in ${loc}`,
       `escort service in ${loc}`,
     ],
     "call-boys": [
@@ -37,6 +40,9 @@ export default function PopularSearches({
       `gigolo service in ${loc}`,
       `call boy in ${loc}`,
       `independent call boys ${loc}`,
+      `male escort job in ${loc}`,
+      `call boy whatsapp number ${loc}`,
+      `local call boys in ${loc}`,
     ],
     massage: [
       `massage in ${loc}`,
@@ -46,6 +52,9 @@ export default function PopularSearches({
       `${loc} spa service`,
       `full body massage ${loc}`,
       `happy ending massage ${loc}`,
+      `home massage service in ${loc}`,
+      `cheap body massage in ${loc}`,
+      `massage girl number ${loc}`,
     ],
   };
 

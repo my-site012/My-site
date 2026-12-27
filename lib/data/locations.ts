@@ -604,6 +604,15 @@ export const EXTENDED_CITIES: string[] = [
 
   // Chandigarh extras
   "Manimajra",
+
+  // High-demand city & locality hubs
+  "Mandarmani", "Modinagar", "Sodepur", "Behala", "Kendujhar", "Chinsurah",
+  "Tuticorin", "Coorg", "Baleshwar", "Burdwan", "Gokarna", "Kasol", "Mcleodganj", "Diu",
+  "Bellandur", "Hebbagodi", "Hennur", "Peenya", "Kundalahalli", "BTM Layout", "TC Palya", "Rajajinagar",
+  "Anna Nagar", "Vadapalani", "Adyar", "Nungambakkam", "Kelambakkam", "Madipakkam", "Sulur",
+  "Kukatpally", "ECIL", "Banjara Hills", "Begumpet", "Ameerpet",
+  "Dadar", "Kothrud", "Aundh", "Katraj", "Wakad",
+  "Murlipura", "Naranpura", "Odhav", "Chandkheda", "Fatehgunj",
 ];
 
 // Helper: check if a city slug belongs to extended cities list

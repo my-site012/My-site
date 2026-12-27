@@ -114,8 +114,13 @@ export function highlightCityKeywords(
 
   const phrasesByCat: Record<string, string[]> = {
     "call-girls": [
+      `Cheap Call Girls in ${esc}`,
+      `Independent Call Girls in ${esc}`,
+      `High Profile Call Girls in ${esc}`,
+      `Local Call Girls in ${esc}`,
       `Call Girls in ${esc}`,
       `Call Girl in ${esc}`,
+      `${esc} Call Girl WhatsApp Number`,
       `${esc} Call Girls Number`,
       `${esc} Call Girls`,
       `${esc} Call Girl`,
@@ -171,7 +176,7 @@ export function getDefaultSeoData(cityName: string, state: string): CitySEOConte
   const metaTitleTemplate = metaTitles[titleIndex].replace(/\(City\)/g, cityName);
   const metaDescriptionTemplate = metaDescriptions[descIndex].replace(/\(City\)/g, cityName);
 
-  const metaKeywordsTemplate = `${cityName} Call Girls, Call Girl in ${cityName}, ${cityName} Call Girls Number, Independent Call Girls ${cityName}, Escort Service ${cityName}, Verified Female Escorts, ${cityName} Female Escorts`;
+  const metaKeywordsTemplate = `${cityName} Call Girls, Call Girl in ${cityName}, ${cityName} Call Girls Number, ${cityName} Call Girl WhatsApp Number, Cheap Call Girls in ${cityName}, Independent Call Girls in ${cityName}, High Profile Call Girls in ${cityName}, Local Call Girls in ${cityName}, Escort Service in ${cityName}, ${cityName} Female Escorts`;
 
   const h1Options = [
     `Call Girls in ${cityName} | Verified Independent Companions`,
