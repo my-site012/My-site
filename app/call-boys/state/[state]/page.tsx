@@ -1,6 +1,7 @@
 import { locations, getAllStates, getStateSlug, getCitySlug } from "@/lib/data/locations";
 import AdCard from "@/components/AdCard";
 import PopularSearches from "@/components/PopularSearches";
+import CallBoysSeoSections from "@/components/CallBoysSeoSections";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getDeterministicBoyImagesPool, getPriceFromId, getBoyNameFromId } from "@/lib/ad-logic";
@@ -208,6 +209,8 @@ export default async function CallBoyStatePage({ params }: { params: Promise<{ s
             <p className="mb-8 leading-relaxed">
               We serve clients across all age groups and preferences. Whether you are looking for a young, energetic college boy, or a mature, sophisticated gentleman, you will find your ideal companion right here.
             </p>
+
+            <CallBoysSeoSections locationName={stateName} />
 
             {/* Rates Table */}
             <h2 className="text-2xl mb-4">Call Boy Service Charges in {stateName}</h2>

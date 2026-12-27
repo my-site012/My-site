@@ -3,6 +3,7 @@ import AdCard from "@/components/AdCard";
 import PaginatedAdGrid from "@/components/PaginatedAdGrid";
 import NearbyCitiesNav from "@/components/NearbyCitiesNav";
 import PopularSearches from "@/components/PopularSearches";
+import CallBoysSeoSections from "@/components/CallBoysSeoSections";
 import { generateEnhancedLocalBusinessSchema, generateBreadcrumbsSchema } from "@/lib/seo-enhancements";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -302,6 +303,8 @@ export default async function CallBoyCityPage({ params }: { params: Promise<{ ci
         <p className="mb-8 leading-relaxed">
           We serve clients across all age groups and preferences. Whether you are looking for a young, energetic college boy, or a mature, sophisticated gentleman, you will find your ideal companion right here on our platform.
         </p>
+
+        <CallBoysSeoSections locationName={cityName} regionName={state} />
 
         {/* Rates Table */}
         <h2 className="text-2xl mb-4">Call Boy Service Charges in {cityName}</h2>
